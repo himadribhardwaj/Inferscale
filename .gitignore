@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.so
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS and editor files
+.DS_Store
+.vscode/
+
+# Model files
+*.onnx
+*.pth
+*.pt
